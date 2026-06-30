@@ -1,0 +1,12 @@
+{
+  "name": "paper-search-ui",
+  "version": "1.0.0",
+  "description": "论文查询助手 - Dify 工作流 Web UI",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["paper-search", "dify", "arxiv"],
+  "license": "MIT"
+}
